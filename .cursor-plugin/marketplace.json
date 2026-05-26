@@ -7,7 +7,7 @@
     {
       "name": "agent-skills",
       "source": "./packages/mcp",
-      "description": "The official MCP for agent-skills. Curated catalog, progressive disclosure flow: Search → load canonical SKILL.md → fetch only validated references. Safe, lean, zero config."
+      "description": "The official MCP for agent-skills. 中文版保留英文原文，并提供中文入口说明。Curated catalog, progressive disclosure flow: Search → load canonical SKILL.md → fetch only validated references. Safe, lean, zero config."
     }
   ]
 }

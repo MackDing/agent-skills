@@ -3,6 +3,12 @@
 </p>
 
 <p align="center">
+  <strong>中文说明：</strong>
+  <a href="README.zh.md">README.zh.md</a>
+  · English original is preserved below.
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/npm/v/@tech-leads-club/agent-skills?style=flat-square&color=blue" alt="npm version" />
   <img src="https://img.shields.io/npm/dt/@tech-leads-club/agent-skills?style=flat-square&color=blue" alt="total downloads" />
   <img src="https://img.shields.io/npm/dm/@tech-leads-club/agent-skills?style=flat-square&color=blue" alt="monthly downloads" />
